@@ -385,6 +385,7 @@ function formatRelativeTime(timestamp) {
 }
 
 function renderWishes() {
+  if (!wishesList) return;
   const wishes = loadWishes();
   wishesList.innerHTML = "";
 

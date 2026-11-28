@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -8,28 +9,33 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
+
 <body>
   <div class="app-shell">
     <!-- ==================== FLOATING TOP CONTROLS ==================== -->
     <div id="floating-controls" class="floating-controls is-hidden">
-      <button id="audio-btn" class="circle-btn circle-btn--dark" type="button" aria-label="Toggle wedding music" title="Toggle Music">
-        <svg id="audio-icon-on" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <button id="audio-btn" class="circle-btn circle-btn--dark" type="button" aria-label="Toggle wedding music"
+        title="Toggle Music">
+        <svg id="audio-icon-on" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
           <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
           <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
         </svg>
-        <svg id="audio-icon-off" class="hidden" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <svg id="audio-icon-off" class="hidden" viewBox="0 0 24 24" width="19" height="19" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
           <line x1="23" y1="9" x2="17" y2="15" />
           <line x1="17" y1="9" x2="23" y2="15" />
         </svg>
       </button>
-      <button id="menu-btn" class="circle-btn circle-btn--light" type="button" aria-label="Open navigation menu" title="Menu">
-        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <button id="menu-btn" class="circle-btn circle-btn--light" type="button" aria-label="Open navigation menu"
+        title="Menu">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round">
           <line x1="4" y1="7" x2="20" y2="7" />
           <line x1="4" y1="12" x2="20" y2="12" />
           <line x1="4" y1="17" x2="20" y2="17" />
@@ -63,11 +69,9 @@
       <section id="cover-section" class="cover-section" aria-label="Wedding Invitation Cover">
         <!-- Inner Invitation Scene Revealed Behind Doors -->
         <div class="intro-scene">
-          <img
-            src="assets/cover-card-bg.jpg"
+          <img src="assets/cover-card-bg.jpg"
             alt="Traditional Hindu wedding card with Ganesha, jasmine garlands, temple gopuram, and bride and groom"
-            class="intro-backdrop-img"
-          />
+            class="intro-backdrop-img" />
 
           <div class="cover-card-content">
             <p class="cover-invite-text" data-field="coverFamiliesLine">
@@ -94,14 +98,16 @@
 
           <button id="scroll-enter-btn" class="scroll-enter-cue" type="button" aria-label="Scroll down to invitation">
             <span>Scroll Down</span>
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <polyline points="6 9 12 15 18 9" />
             </svg>
           </button>
         </div>
 
         <!-- Swinging Carved Wooden Doors (Closed until Tap to Open) -->
-        <div id="doors-stage" class="doors-stage" role="button" tabindex="0" aria-label="Tap to open carved temple doors">
+        <div id="doors-stage" class="doors-stage" role="button" tabindex="0"
+          aria-label="Tap to open carved temple doors">
           <div class="door-panel door-left">
             <img src="assets/door-full.jpg" alt="Left carved teakwood door" class="door-img door-img--left" />
           </div>
@@ -193,18 +199,18 @@
         </div>
 
         <div class="hero-artwork-wrap">
-          <img
-            src="assets/temple-hero.jpg"
+          <img src="assets/temple-hero.jpg"
             alt="Traditional Kerala temple, brass Nilavilakku lamp, Uruli jasmine bowl, and lotus"
-            class="blended-art hero-art"
-          />
+            class="blended-art hero-art" />
         </div>
 
         <!-- Wave Divider -->
         <div class="wave-divider" aria-hidden="true">
           <svg viewBox="0 0 430 42" preserveAspectRatio="none">
-            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1"
+              stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none"
+              stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
           </svg>
         </div>
       </section>
@@ -287,16 +293,15 @@
           <p class="wellwishers-text" data-field="blessingsOf">Our Beloved Family &amp; Well-wishers</p>
         </div>
 
-        <img
-          src="assets/nalukettu-divider.jpg"
-          alt="Traditional Kerala Nalukettu pavilion by the backwaters"
-          class="blended-art nalukettu-art"
-        />
+        <img src="assets/nalukettu-divider.jpg" alt="Traditional Kerala Nalukettu pavilion by the backwaters"
+          class="blended-art nalukettu-art" />
 
         <div class="wave-divider" aria-hidden="true">
           <svg viewBox="0 0 430 42" preserveAspectRatio="none">
-            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1"
+              stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none"
+              stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
           </svg>
         </div>
       </section>
@@ -315,7 +320,8 @@
         <div class="event-details">
           <div class="event-row">
             <div class="event-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
                 <rect x="3" y="4" width="18" height="18" rx="2" />
                 <line x1="16" y1="2" x2="16" y2="6" />
                 <line x1="8" y1="2" x2="8" y2="6" />
@@ -331,7 +337,8 @@
 
           <div class="event-row">
             <div class="event-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"
+                stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="9" />
                 <polyline points="12 7 12 12 15.5 14" />
               </svg>
@@ -374,7 +381,8 @@
 
         <div class="calendar-actions">
           <a id="gcal-link" class="pill-outline-btn" href="#" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="3" y="4" width="18" height="18" rx="2" />
               <line x1="16" y1="2" x2="16" y2="6" />
               <line x1="8" y1="2" x2="8" y2="6" />
@@ -383,7 +391,8 @@
             <span>Add to Google Calendar</span>
           </a>
           <button id="ics-btn" class="pill-outline-btn" type="button">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
               <polyline points="7 10 12 15 17 10" />
               <line x1="12" y1="15" x2="12" y2="3" />
@@ -394,8 +403,10 @@
 
         <div class="wave-divider" aria-hidden="true">
           <svg viewBox="0 0 430 42" preserveAspectRatio="none">
-            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1"
+              stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none"
+              stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
           </svg>
         </div>
       </section>
@@ -418,7 +429,8 @@
         </div>
 
         <div class="section-icon-pin" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
             <circle cx="12" cy="10" r="3" />
           </svg>
@@ -432,11 +444,9 @@
         </div>
 
         <div class="venue-journey-frame">
-          <img
-            src="assets/venue-journey.jpg"
+          <img src="assets/venue-journey.jpg"
             alt="Journey from Vadakkunnathan Temple Thrissur to Sree Padmanabhaswamy Temple Thiruvananthapuram"
-            class="blended-art venue-journey-art"
-          />
+            class="blended-art venue-journey-art" />
           <span class="journey-label journey-label--top">THIRUVANANTHAPURAM</span>
           <span class="journey-label journey-label--bottom">THRISSUR</span>
         </div>
@@ -447,7 +457,8 @@
             <h3 class="venue-name" data-field="venueName">Sree Padmanabhaswamy Temple Mandapam</h3>
             <span class="arrow-flourish right" aria-hidden="true">&mdash;&laquo;</span>
           </div>
-          <p class="venue-address" data-field="venueAddress">East Fort, Pazhavangadi, Thiruvananthapuram, Kerala 695023</p>
+          <p class="venue-address" data-field="venueAddress">East Fort, Pazhavangadi, Thiruvananthapuram, Kerala 695023
+          </p>
         </div>
 
         <div class="ornament-line">
@@ -457,7 +468,8 @@
         </div>
 
         <a id="directions-link" class="pill-solid-btn" href="#" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <polygon points="3 11 22 2 13 21 11 13 3 11" />
           </svg>
           <span>Get Directions</span>
@@ -465,8 +477,10 @@
 
         <div class="wave-divider" aria-hidden="true">
           <svg viewBox="0 0 430 42" preserveAspectRatio="none">
-            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1"
+              stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none"
+              stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
           </svg>
         </div>
       </section>
@@ -480,37 +494,28 @@
 
         <form id="wish-form" class="wish-form" novalidate>
           <label class="pill-input-wrap">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
               <circle cx="12" cy="7" r="4" />
             </svg>
-            <input
-              id="wish-name"
-              type="text"
-              placeholder="Your Name *"
-              maxlength="48"
-              required
-            />
+            <input id="wish-name" type="text" placeholder="Your Name *" maxlength="48" required />
           </label>
 
           <label class="pill-input-wrap">
-            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 20h9" />
               <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
             </svg>
-            <input
-              id="wish-message"
-              type="text"
-              placeholder="Write your wishes here... *"
-              maxlength="220"
-              required
-            />
+            <input id="wish-message" type="text" placeholder="Write your wishes here... *" maxlength="220" required />
           </label>
 
           <p id="wish-feedback" class="wish-feedback" role="status" aria-live="polite"></p>
 
           <button class="pill-solid-btn" type="submit">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <line x1="22" y1="2" x2="11" y2="13" />
               <polygon points="22 2 15 22 11 13 2 9 22 2" />
             </svg>
@@ -518,43 +523,15 @@
           </button>
         </form>
 
-        <img
-          src="assets/nalukettu-divider.jpg"
-          alt="Kerala Nalukettu pavilion divider"
-          class="blended-art nalukettu-art"
-        />
-
-        <div class="wave-divider wave-divider--plain" aria-hidden="true">
-          <svg viewBox="0 0 430 34" preserveAspectRatio="none">
-            <path d="M0,18 Q107,2 215,18 Q323,34 430,16" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-          </svg>
-        </div>
-
-        <div class="section-icon-heart" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-          </svg>
-        </div>
-        <h2 class="script-title">Blessings &amp; Wishes</h2>
-
-        <div class="ornament-line">
-          <span></span>
-          <span class="chakra-icon" aria-hidden="true"></span>
-          <span></span>
-        </div>
-
-        <div id="wishes-list" class="wishes-list" aria-live="polite"></div>
-
-        <img
-          src="assets/nalukettu-divider.jpg"
-          alt="Kerala Nalukettu pavilion divider"
-          class="blended-art nalukettu-art"
-        />
+        <img src="assets/nalukettu-divider.jpg" alt="Kerala Nalukettu pavilion divider"
+          class="blended-art nalukettu-art" />
 
         <div class="wave-divider" aria-hidden="true">
           <svg viewBox="0 0 430 42" preserveAspectRatio="none">
-            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
-            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1"
+              stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none"
+              stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
           </svg>
         </div>
       </section>
@@ -599,8 +576,10 @@
 
         <div class="ornament-line short">
           <span></span>
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#B5842A" stroke-width="1.6" aria-hidden="true">
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#B5842A" stroke-width="1.6"
+            aria-hidden="true">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
           </svg>
           <span></span>
         </div>
@@ -614,23 +593,21 @@
           <span></span>
         </div>
 
-        <img
-          src="assets/temple-hero.jpg"
-          alt="Kerala temple, Nilavilakku, jasmine Uruli, and lotus illustration"
-          class="blended-art footer-art"
-        />
+        <img src="assets/temple-hero.jpg" alt="Kerala temple, Nilavilakku, jasmine Uruli, and lotus illustration"
+          class="blended-art footer-art" />
 
-        <button id="replay-btn" class="pill-outline-btn" type="button">
+        <!-- <button id="replay-btn" class="pill-outline-btn" type="button">
           Replay Invitation
-        </button>
+        </button> -->
 
-        <footer class="site-footer" data-field="footerBrand">
+        <!-- <footer class="site-footer" data-field="footerBrand">
           SHUBH VIVAH &bull; &copy; 2027
-        </footer>
+        </footer> -->
       </section>
     </main>
   </div>
 
   <script src="script.js"></script>
 </body>
+
 </html>
