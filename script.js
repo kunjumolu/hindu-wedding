@@ -109,7 +109,7 @@ function handleTapToOpen() {
   if (isDoorsOpen) return;
   isDoorsOpen = true;
 
-  // Start gentle music on user tap, swing doors open, then fade out and remove doors completely
+  // Start gentle music on user tap, swing doors open, then unlock page scroll and remove doors
   startMusic();
   coverSection.classList.add("doors-open");
 
@@ -118,6 +118,7 @@ function handleTapToOpen() {
 
   doorFadeTimer = setTimeout(() => {
     doorsStage.classList.add("is-fading");
+    document.documentElement.classList.remove("doors-locked");
     document.body.style.overflow = "";
   }, 1150);
 
@@ -137,6 +138,7 @@ function replayInvitation() {
   window.scrollTo({ top: 0, behavior: "smooth" });
   setTimeout(() => {
     if (!isDoorsOpen) {
+      document.documentElement.classList.add("doors-locked");
       document.body.style.overflow = "hidden";
     }
   }, 550);
@@ -155,24 +157,24 @@ function syncFloatingControls() {
 
 window.addEventListener("scroll", syncFloatingControls, { passive: true });
 
-doorsStage.addEventListener("click", handleTapToOpen);
-doorsStage.addEventListener("keydown", (e) => {
+doorsStage?.addEventListener("click", handleTapToOpen);
+doorsStage?.addEventListener("keydown", (e) => {
   if (e.key === "Enter" || e.key === " ") {
     e.preventDefault();
     handleTapToOpen();
   }
 });
 
-tapOpenBtn.addEventListener("click", (e) => {
+tapOpenBtn?.addEventListener("click", (e) => {
   e.stopPropagation();
   handleTapToOpen();
 });
 
-scrollEnterBtn.addEventListener("click", () => {
-  heroSection.scrollIntoView({ behavior: "smooth" });
+scrollEnterBtn?.addEventListener("click", () => {
+  heroSection?.scrollIntoView({ behavior: "smooth" });
 });
-replayBtn.addEventListener("click", replayInvitation);
-navReplayBtn.addEventListener("click", replayInvitation);
+replayBtn?.addEventListener("click", replayInvitation);
+navReplayBtn?.addEventListener("click", replayInvitation);
 
 /* ==================== DRAWER MENU ==================== */
 const menuBtn = document.getElementById("menu-btn");
@@ -317,7 +319,7 @@ function updateCountdown() {
 }
 
 /* ==================== .ICS CALENDAR DOWNLOAD ==================== */
-document.getElementById("ics-btn").addEventListener("click", () => {
+document.getElementById("ics-btn")?.addEventListener("click", () => {
   const icsLines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
@@ -425,7 +427,7 @@ function renderWishes() {
   });
 }
 
-wishForm.addEventListener("submit", (e) => {
+wishForm?.addEventListener("submit", (e) => {
   e.preventDefault();
   const name = wishNameInput.value.trim();
   const message = wishMsgInput.value.trim();
@@ -450,6 +452,7 @@ wishForm.addEventListener("submit", (e) => {
 });
 
 /* ==================== INIT ==================== */
+document.documentElement.classList.add("doors-locked");
 document.body.style.overflow = "hidden";
 window.scrollTo({ top: 0, behavior: "instant" });
 hydrateContent();
