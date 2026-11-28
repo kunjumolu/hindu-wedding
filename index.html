@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Wedding Invitation | Karthik &amp; Devika</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== FLOATING TOP CONTROLS ==================== -->
+    <div id="floating-controls" class="floating-controls is-hidden">
+      <button id="audio-btn" class="circle-btn circle-btn--dark" type="button" aria-label="Toggle wedding music" title="Toggle Music">
+        <svg id="audio-icon-on" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="audio-icon-off" class="hidden" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+          <line x1="23" y1="9" x2="17" y2="15" />
+          <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+      </button>
+      <button id="menu-btn" class="circle-btn circle-btn--light" type="button" aria-label="Open navigation menu" title="Menu">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="17" x2="20" y2="17" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Navigation Drawer -->
+    <div id="nav-backdrop" class="nav-backdrop" aria-hidden="true"></div>
+    <nav id="nav-drawer" class="nav-drawer" aria-label="Invitation sections">
+      <div class="nav-drawer-head">
+        <span class="nav-brand" data-field="coupleMonogram">K &amp; D</span>
+        <button id="nav-close-btn" class="nav-close-btn" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#hero" data-nav>Home</a></li>
+        <li><a href="#families" data-nav>Our Families</a></li>
+        <li><a href="#wedding" data-nav>The Wedding</a></li>
+        <li><a href="#venue" data-nav>Venue</a></li>
+        <li><a href="#wishes" data-nav>Blessings &amp; Wishes</a></li>
+        <li><a href="#thank-you" data-nav>Thank You</a></li>
+      </ul>
+      <button id="nav-replay-btn" class="pill-outline-btn nav-replay-btn" type="button">
+        Replay Door Intro
+      </button>
+    </nav>
+
+    <!-- ==================== LANDING PAGE (ALL SCROLLABLE SECTIONS) ==================== -->
+    <main id="landing-page" class="landing-page">
+      <!-- PAGE 1: OPEN DOOR COVER -->
+      <section id="cover-section" class="cover-section" aria-label="Wedding Invitation Cover">
+        <button id="skip-btn" class="skip-pill" type="button" aria-label="Skip opening animation">
+          SKIP
+        </button>
+
+        <!-- Inner Invitation Scene Revealed Behind Doors -->
+        <div class="intro-scene">
+          <img
+            src="assets/cover-card-bg.jpg"
+            alt="Traditional Hindu wedding card with Ganesha, jasmine garlands, temple gopuram, and bride and groom"
+            class="intro-backdrop-img"
+          />
+
+          <div class="cover-card-content">
+            <p class="cover-invite-text" data-field="coverFamiliesLine">
+              The Krishnan and Nair families<br />
+              cordially request your presence<br />
+              at the
+            </p>
+
+            <h2 class="cover-event-heading" data-field="coverEventType">HINDU MARRIAGE</h2>
+
+            <p class="cover-of-text">of</p>
+
+            <h1 class="cover-couple-names">
+              <span data-field="groomShortName">KARTHIK</span>
+              <span class="cover-amp">&amp;</span>
+              <span data-field="brideShortName">DEVIKA</span>
+            </h1>
+
+            <p class="cover-date-row" data-field="coverDateFormatted">24 &nbsp;|&nbsp; Jan &nbsp;|&nbsp; 2027</p>
+
+            <p class="cover-venue-row" data-field="coverVenueUpper">KUMARAKOM LAKE RESORT</p>
+
+            <p class="cover-timing-text" data-field="coverCeremonyNote">
+              Muhurtham: 10:15am till 11:30am<br />
+              Ceremony thereafter, followed by sadya
+            </p>
+          </div>
+
+          <button id="scroll-enter-btn" class="scroll-enter-cue" type="button" aria-label="Scroll down to invitation">
+            <span>Scroll Down</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Swinging Carved Wooden Doors (Closed until Tap to Open) -->
+        <div id="doors-stage" class="doors-stage" role="button" tabindex="0" aria-label="Tap to open carved temple doors">
+          <div class="door-panel door-left">
+            <img src="assets/door-full.jpg" alt="Left carved teakwood door" class="door-img door-img--left" />
+          </div>
+          <div class="door-panel door-right">
+            <img src="assets/door-full.jpg" alt="Right carved teakwood door" class="door-img door-img--right" />
+          </div>
+          <button id="tap-open-btn" class="tap-open-text-btn" type="button">
+            <span>Tap to Open</span>
+          </button>
+        </div>
+      </section>
+
+      <div class="sunbeam-overlay" aria-hidden="true"></div>
+
+      <!-- PAGE 2: HERO -->
+      <section id="hero" class="section section-hero">
+        <!-- Corner Garlands & Top Hanging Lamp -->
+        <div class="hero-top-decor" aria-hidden="true">
+          <svg class="corner-garland left" viewBox="0 0 90 135">
+            <path d="M18,0 Q14,45 19,104" fill="none" stroke="#4D6E48" stroke-width="1.6" />
+            <path d="M40,0 Q38,32 41,72" fill="none" stroke="#4D6E48" stroke-width="1.3" />
+            <ellipse cx="14" cy="18" rx="7" ry="11" transform="rotate(-25 14 18)" fill="#587A4E" opacity="0.85" />
+            <ellipse cx="27" cy="22" rx="7" ry="11" transform="rotate(25 27 22)" fill="#6C8F5F" opacity="0.85" />
+            <circle cx="18" cy="40" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="18" cy="54" r="6.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="18" cy="68" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="18" cy="83" r="5.5" fill="#C48B28" />
+            <path d="M18,89 L14,104 L18,99 L22,104 Z" fill="#0F4C3A" />
+            <circle cx="40" cy="34" r="5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="40" cy="47" r="5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <path d="M40,54 L36,68 L40,63 L44,68 Z" fill="#C48B28" />
+          </svg>
+
+          <svg class="top-hanging-lamp" viewBox="0 0 64 56">
+            <line x1="32" y1="0" x2="32" y2="16" stroke="#9B6E21" stroke-width="1.6" />
+            <path d="M32,8 Q34,12 32,16 Q30,12 32,8 Z" fill="#E89E24" />
+            <ellipse cx="32" cy="24" rx="18" ry="6" fill="#B5842A" stroke="#785212" stroke-width="1" />
+            <path d="M14,24 Q32,44 50,24 Z" fill="#9A6D1F" />
+            <path d="M24,40 L40,40 L37,46 L27,46 Z" fill="#785212" />
+            <circle cx="12" cy="22" r="2.2" fill="#F2B830" />
+            <circle cx="52" cy="22" r="2.2" fill="#F2B830" />
+          </svg>
+
+          <svg class="corner-garland right" viewBox="0 0 90 135">
+            <path d="M72,0 Q76,45 71,104" fill="none" stroke="#4D6E48" stroke-width="1.6" />
+            <path d="M50,0 Q52,32 49,72" fill="none" stroke="#4D6E48" stroke-width="1.3" />
+            <ellipse cx="76" cy="18" rx="7" ry="11" transform="rotate(25 76 18)" fill="#587A4E" opacity="0.85" />
+            <ellipse cx="63" cy="22" rx="7" ry="11" transform="rotate(-25 63 22)" fill="#6C8F5F" opacity="0.85" />
+            <circle cx="72" cy="40" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="72" cy="54" r="6.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="72" cy="68" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="72" cy="83" r="5.5" fill="#C48B28" />
+            <path d="M72,89 L68,104 L72,99 L76,104 Z" fill="#0F4C3A" />
+            <circle cx="50" cy="34" r="5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="50" cy="47" r="5" fill="#FFFDF8" stroke="#D9C7A3" stroke-width="0.9" />
+            <path d="M50,54 L46,68 L50,63 L54,68 Z" fill="#C48B28" />
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <p class="tracked-upper">YOU ARE<br />CORDIALLY INVITED<br />TO THE</p>
+
+          <div class="ornament-line">
+            <span></span>
+            <span class="chakra-icon" aria-hidden="true"></span>
+            <span></span>
+          </div>
+
+          <h2 class="script-title script-title--xl">Wedding</h2>
+          <p class="tracked-sub">CELEBRATION OF</p>
+
+          <h1 class="hero-names">
+            <span data-field="groomName">Karthik Krishnan</span>
+          </h1>
+          <div class="ornament-line short">
+            <span></span>
+            <em class="serif-amp">&amp;</em>
+            <span></span>
+          </div>
+          <h1 class="hero-names">
+            <span data-field="brideName">Devika Nair</span>
+          </h1>
+
+          <div class="ornament-line">
+            <span></span>
+            <span class="chakra-icon" aria-hidden="true"></span>
+            <span></span>
+          </div>
+        </div>
+
+        <div class="hero-artwork-wrap">
+          <img
+            src="assets/temple-hero.jpg"
+            alt="Traditional Kerala temple, brass Nilavilakku lamp, Uruli jasmine bowl, and lotus"
+            class="blended-art hero-art"
+          />
+          <button id="scroll-next-btn" class="next-circle-btn" type="button" aria-label="Scroll to Our Families">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 6 15 12 9 18" />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Wave Divider -->
+        <div class="wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 430 42" preserveAspectRatio="none">
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 2: OUR FAMILIES -->
+      <section id="families" class="section section-families">
+        <!-- Leafy Vines Top Corners -->
+        <div class="leaf-corners" aria-hidden="true">
+          <svg class="leaf-corner left" viewBox="0 0 110 90">
+            <path d="M6,4 Q42,26 88,68" fill="none" stroke="#6E8259" stroke-width="1.2" />
+            <ellipse cx="22" cy="24" rx="5" ry="12" transform="rotate(-40 22 24)" fill="#7A8F63" opacity="0.6" />
+            <ellipse cx="38" cy="18" rx="4.5" ry="11" transform="rotate(15 38 18)" fill="#5E754B" opacity="0.55" />
+            <ellipse cx="48" cy="42" rx="5" ry="12" transform="rotate(-55 48 42)" fill="#7A8F63" opacity="0.55" />
+            <ellipse cx="64" cy="36" rx="4" ry="10" transform="rotate(10 64 36)" fill="#8B9E72" opacity="0.5" />
+            <ellipse cx="76" cy="60" rx="4" ry="9" transform="rotate(-45 76 60)" fill="#7A8F63" opacity="0.45" />
+          </svg>
+          <svg class="leaf-corner right" viewBox="0 0 110 90">
+            <path d="M104,4 Q68,26 22,68" fill="none" stroke="#6E8259" stroke-width="1.2" />
+            <ellipse cx="88" cy="24" rx="5" ry="12" transform="rotate(40 88 24)" fill="#7A8F63" opacity="0.6" />
+            <ellipse cx="72" cy="18" rx="4.5" ry="11" transform="rotate(-15 72 18)" fill="#5E754B" opacity="0.55" />
+            <ellipse cx="62" cy="42" rx="5" ry="12" transform="rotate(55 62 42)" fill="#7A8F63" opacity="0.55" />
+            <ellipse cx="46" cy="36" rx="4" ry="10" transform="rotate(-10 46 36)" fill="#8B9E72" opacity="0.5" />
+            <ellipse cx="34" cy="60" rx="4" ry="9" transform="rotate(45 34 60)" fill="#7A8F63" opacity="0.45" />
+          </svg>
+        </div>
+
+        <div class="section-icon-lotus" aria-hidden="true"></div>
+        <h2 class="script-title">Our Families</h2>
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div class="families-grid">
+          <article class="family-arch-card">
+            <div class="card-lotus" aria-hidden="true"></div>
+            <h3 class="card-role">Groom's Family</h3>
+            <div class="card-dot-line"><span></span><b>&bull;</b><span></span></div>
+            <p class="card-relation">S/o</p>
+            <p class="card-parents" data-field="groomParents">Mr. Krishnan Unni<br />&amp; Mrs. Suma Krishnan</p>
+            <p class="card-address" data-field="groomAddress">Sreeragam House<br />Thrissur, Kerala</p>
+          </article>
+
+          <article class="family-arch-card">
+            <div class="card-lotus" aria-hidden="true"></div>
+            <h3 class="card-role">Bride's Family</h3>
+            <div class="card-dot-line"><span></span><b>&bull;</b><span></span></div>
+            <p class="card-relation">D/o</p>
+            <p class="card-parents" data-field="brideParents">Mr. Gopalakrishnan Nair<br />&amp; Mrs. Geetha Nair</p>
+            <p class="card-address" data-field="brideAddress">Lakshmi Nivas<br />Palakkad, Kerala</p>
+          </article>
+        </div>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div class="arrow-banner">
+          <span class="arrow-flourish left" aria-hidden="true">&raquo;&mdash;</span>
+          <div class="script-pill">Sharing Our Happiness</div>
+          <span class="arrow-flourish right" aria-hidden="true">&mdash;&laquo;</span>
+        </div>
+
+        <div class="siblings-block">
+          <p class="siblings-label">GROOM'S SIBLINGS</p>
+          <p class="siblings-names" data-field="groomSiblings">Lakshmi Krishnan</p>
+          <p class="siblings-label siblings-label--gap">BRIDE'S SIBLINGS</p>
+          <p class="siblings-names" data-field="brideSiblings">Aravind Nair</p>
+        </div>
+
+        <div class="blessings-subhead">
+          <div class="arrow-banner arrow-banner--plain">
+            <span class="arrow-flourish left" aria-hidden="true">&raquo;&mdash;</span>
+            <h3 class="script-sub">With the Blessings of</h3>
+            <span class="arrow-flourish right" aria-hidden="true">&mdash;&laquo;</span>
+          </div>
+          <p class="wellwishers-text" data-field="blessingsOf">Our Beloved Family &amp; Well-wishers</p>
+        </div>
+
+        <img
+          src="assets/nalukettu-divider.jpg"
+          alt="Traditional Kerala Nalukettu pavilion by the backwaters"
+          class="blended-art nalukettu-art"
+        />
+
+        <div class="wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 430 42" preserveAspectRatio="none">
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 3: THE WEDDING & COUNTDOWN -->
+      <section id="wedding" class="section section-wedding">
+        <p class="script-kicker">The</p>
+        <h2 class="script-title script-title--lg">Wedding</h2>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div class="event-details">
+          <div class="event-row">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <line x1="16" y1="2" x2="16" y2="6" />
+                <line x1="8" y1="2" x2="8" y2="6" />
+                <line x1="3" y1="10" x2="21" y2="10" />
+              </svg>
+            </div>
+            <div class="event-sep" aria-hidden="true"></div>
+            <div class="event-text">
+              <p class="event-primary" data-field="weddingDay">Sunday,</p>
+              <p class="event-secondary" data-field="weddingDate">24 January 2027</p>
+            </div>
+          </div>
+
+          <div class="event-row">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <polyline points="12 7 12 12 15.5 14" />
+              </svg>
+            </div>
+            <div class="event-sep" aria-hidden="true"></div>
+            <div class="event-text">
+              <p class="event-primary" data-field="ceremonyTitle">Muhurtham (Thalikettu)</p>
+              <p class="event-secondary" data-field="ceremonyTime">10:15 AM &ndash; 11:30 AM</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div class="countdown-box" aria-live="polite">
+          <p class="countdown-heading">COUNTDOWN TO THE WEDDING</p>
+          <div class="countdown-grid">
+            <div class="countdown-tile">
+              <span id="cd-days" class="cd-num">00</span>
+              <span class="cd-label">Days</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="cd-hours" class="cd-num">00</span>
+              <span class="cd-label">Hours</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="cd-minutes" class="cd-num">00</span>
+              <span class="cd-label">Minutes</span>
+            </div>
+            <div class="countdown-tile">
+              <span id="cd-seconds" class="cd-num">00</span>
+              <span class="cd-label">Seconds</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="calendar-actions">
+          <a id="gcal-link" class="pill-outline-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>Add to Google Calendar</span>
+          </a>
+          <button id="ics-btn" class="pill-outline-btn" type="button">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            <span>Save to Apple / Outlook Calendar</span>
+          </button>
+        </div>
+
+        <div class="wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 430 42" preserveAspectRatio="none">
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 4: VENUE -->
+      <section id="venue" class="section section-venue">
+        <div class="leaf-corners" aria-hidden="true">
+          <svg class="leaf-corner left" viewBox="0 0 110 90">
+            <path d="M6,4 Q42,26 88,68" fill="none" stroke="#6E8259" stroke-width="1.2" />
+            <ellipse cx="22" cy="24" rx="5" ry="12" transform="rotate(-40 22 24)" fill="#7A8F63" opacity="0.6" />
+            <ellipse cx="38" cy="18" rx="4.5" ry="11" transform="rotate(15 38 18)" fill="#5E754B" opacity="0.55" />
+            <ellipse cx="48" cy="42" rx="5" ry="12" transform="rotate(-55 48 42)" fill="#7A8F63" opacity="0.55" />
+          </svg>
+          <svg class="leaf-corner right" viewBox="0 0 110 90">
+            <path d="M104,4 Q68,26 22,68" fill="none" stroke="#6E8259" stroke-width="1.2" />
+            <ellipse cx="88" cy="24" rx="5" ry="12" transform="rotate(40 88 24)" fill="#7A8F63" opacity="0.6" />
+            <ellipse cx="72" cy="18" rx="4.5" ry="11" transform="rotate(-15 72 18)" fill="#5E754B" opacity="0.55" />
+            <ellipse cx="62" cy="42" rx="5" ry="12" transform="rotate(55 62 42)" fill="#7A8F63" opacity="0.55" />
+          </svg>
+        </div>
+
+        <div class="section-icon-pin" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+        </div>
+        <h2 class="script-title">Venue</h2>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div class="venue-arch-frame">
+          <img
+            src="assets/venue-temple.jpg"
+            alt="Traditional Kerala temple mandapam venue illustration"
+            class="blended-art venue-art"
+          />
+        </div>
+
+        <div class="venue-details">
+          <div class="arrow-banner arrow-banner--plain">
+            <span class="arrow-flourish left" aria-hidden="true">&raquo;&mdash;</span>
+            <h3 class="venue-name" data-field="venueName">Kumarakom Lake Resort</h3>
+            <span class="arrow-flourish right" aria-hidden="true">&mdash;&laquo;</span>
+          </div>
+          <p class="venue-address" data-field="venueAddress">Vayitharamattom, Kumarakom, Kottayam, Kerala 686563</p>
+        </div>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <a id="directions-link" class="pill-solid-btn" href="#" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+          </svg>
+          <span>Get Directions</span>
+        </a>
+
+        <img
+          src="assets/nalukettu-divider.jpg"
+          alt="Kerala backwaters palm silhouette"
+          class="blended-art nalukettu-art nalukettu-art--soft"
+        />
+
+        <div class="wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 430 42" preserveAspectRatio="none">
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 5: BLESSINGS & WISHES -->
+      <section id="wishes" class="section section-wishes">
+        <p class="wishes-prompt">
+          Shower your blessings and warm wishes<br />
+          as we begin this new chapter together.
+        </p>
+
+        <form id="wish-form" class="wish-form" novalidate>
+          <label class="pill-input-wrap">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <input
+              id="wish-name"
+              type="text"
+              placeholder="Your Name *"
+              maxlength="48"
+              required
+            />
+          </label>
+
+          <label class="pill-input-wrap">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9" />
+              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+            </svg>
+            <input
+              id="wish-message"
+              type="text"
+              placeholder="Write your wishes here... *"
+              maxlength="220"
+              required
+            />
+          </label>
+
+          <p id="wish-feedback" class="wish-feedback" role="status" aria-live="polite"></p>
+
+          <button class="pill-solid-btn" type="submit">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            <span>Send Wishes</span>
+          </button>
+        </form>
+
+        <img
+          src="assets/nalukettu-divider.jpg"
+          alt="Kerala Nalukettu pavilion divider"
+          class="blended-art nalukettu-art"
+        />
+
+        <div class="wave-divider wave-divider--plain" aria-hidden="true">
+          <svg viewBox="0 0 430 34" preserveAspectRatio="none">
+            <path d="M0,18 Q107,2 215,18 Q323,34 430,16" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+          </svg>
+        </div>
+
+        <div class="section-icon-heart" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+        </div>
+        <h2 class="script-title">Blessings &amp; Wishes</h2>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <div id="wishes-list" class="wishes-list" aria-live="polite"></div>
+
+        <img
+          src="assets/nalukettu-divider.jpg"
+          alt="Kerala Nalukettu pavilion divider"
+          class="blended-art nalukettu-art"
+        />
+
+        <div class="wave-divider" aria-hidden="true">
+          <svg viewBox="0 0 430 42" preserveAspectRatio="none">
+            <path d="M0,26 Q107,6 215,24 Q323,42 430,22" fill="none" stroke="#B5842A" stroke-width="1" stroke-opacity="0.5" />
+            <path d="M210,16 C210,7 220,7 220,16 C220,21 213,24 206,25 M220,16 C220,21 227,24 234,25" fill="none" stroke="#0F4C3A" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 6: THANK YOU & FOOTER -->
+      <section id="thank-you" class="section section-thankyou">
+        <div class="thankyou-garlands" aria-hidden="true">
+          <svg class="corner-garland left" viewBox="0 0 90 120">
+            <path d="M22,0 Q19,42 23,95" fill="none" stroke="#4D6E48" stroke-width="1.5" />
+            <ellipse cx="17" cy="16" rx="6" ry="10" transform="rotate(-25 17 16)" fill="#587A4E" opacity="0.85" />
+            <circle cx="22" cy="34" r="5.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="22" cy="48" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="22" cy="62" r="5.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="22" cy="76" r="5" fill="#C48B28" />
+            <path d="M22,82 L18,96 L22,91 L26,96 Z" fill="#0F4C3A" />
+          </svg>
+          <svg class="corner-garland right" viewBox="0 0 90 120">
+            <path d="M68,0 Q71,42 67,95" fill="none" stroke="#4D6E48" stroke-width="1.5" />
+            <ellipse cx="73" cy="16" rx="6" ry="10" transform="rotate(25 73 16)" fill="#587A4E" opacity="0.85" />
+            <circle cx="68" cy="34" r="5.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="68" cy="48" r="6" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="68" cy="62" r="5.5" fill="#FFFDF8" stroke="#D7C39B" stroke-width="0.9" />
+            <circle cx="68" cy="76" r="5" fill="#C48B28" />
+            <path d="M68,82 L64,96 L68,91 L72,96 Z" fill="#0F4C3A" />
+          </svg>
+        </div>
+
+        <div class="section-icon-lotus" aria-hidden="true"></div>
+        <h2 class="script-title script-title--lg">Thank You</h2>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <p class="thankyou-body">
+          Your presence and blessings will make our<br />
+          day complete. Thank you for being part of<br />
+          our story.
+        </p>
+
+        <div class="ornament-line short">
+          <span></span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#B5842A" stroke-width="1.6" aria-hidden="true">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span></span>
+        </div>
+
+        <p class="with-love-label">With Love,</p>
+        <p class="script-signoff" data-field="coupleNames">Karthik Krishnan &amp; Devika Nair</p>
+
+        <div class="ornament-line">
+          <span></span>
+          <span class="chakra-icon" aria-hidden="true"></span>
+          <span></span>
+        </div>
+
+        <img
+          src="assets/temple-hero.jpg"
+          alt="Kerala temple, Nilavilakku, jasmine Uruli, and lotus illustration"
+          class="blended-art footer-art"
+        />
+
+        <button id="replay-btn" class="pill-outline-btn" type="button">
+          Replay Invitation
+        </button>
+
+        <footer class="site-footer" data-field="footerBrand">
+          SHUBH VIVAH &bull; &copy; 2027
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
