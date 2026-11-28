@@ -9,8 +9,7 @@ const WEDDING_CONFIG = {
   brideShortName: "DEVIKA",
   coupleMonogram: "K & D",
   coverFamiliesLine:
-    "The Krishnan and Nair families<br>cordially request your presence<br>at the",
-  coverEventType: "HINDU MARRIAGE",
+    "The Krishnan and Nair families<br>cordially request your presence<br>at the wedding of",
   coverDateFormatted: "24 &nbsp;|&nbsp; Jan &nbsp;|&nbsp; 2027",
   coverVenueUpper: "SREE PADMANABHASWAMY TEMPLE",
   coverCeremonyNote:
