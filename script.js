@@ -100,7 +100,6 @@ const scrollEnterBtn = document.getElementById("scroll-enter-btn");
 const floatingControls = document.getElementById("floating-controls");
 const replayBtn = document.getElementById("replay-btn");
 const navReplayBtn = document.getElementById("nav-replay-btn");
-const scrollNextBtn = document.getElementById("scroll-next-btn");
 
 let doorFadeTimer = null;
 let doorGoneTimer = null;
@@ -174,10 +173,6 @@ scrollEnterBtn.addEventListener("click", () => {
 });
 replayBtn.addEventListener("click", replayInvitation);
 navReplayBtn.addEventListener("click", replayInvitation);
-
-scrollNextBtn.addEventListener("click", () => {
-  document.getElementById("families").scrollIntoView({ behavior: "smooth" });
-});
 
 /* ==================== DRAWER MENU ==================== */
 const menuBtn = document.getElementById("menu-btn");

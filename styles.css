@@ -708,28 +708,6 @@ body {
   -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%, #000 90%, transparent 100%);
 }
 
-.next-circle-btn {
-  position: relative;
-  margin: -18px auto 0;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  border: none;
-  background: var(--primary);
-  color: #fbf6ea;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  box-shadow: 0 8px 18px rgba(15, 76, 58, 0.32);
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
-.next-circle-btn:hover {
-  background: var(--primary-dark);
-  transform: translateY(2px);
-}
-
 /* ==================== SECTION 2: OUR FAMILIES ==================== */
 .section-families {
   padding-top: 28px;
