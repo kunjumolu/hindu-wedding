@@ -12,13 +12,13 @@ const WEDDING_CONFIG = {
     "The Krishnan and Nair families<br>cordially request your presence<br>at the",
   coverEventType: "HINDU MARRIAGE",
   coverDateFormatted: "24 &nbsp;|&nbsp; Jan &nbsp;|&nbsp; 2027",
-  coverVenueUpper: "KUMARAKOM LAKE RESORT",
+  coverVenueUpper: "SREE PADMANABHASWAMY TEMPLE",
   coverCeremonyNote:
     "Muhurtham: 10:15am till 11:30am<br>Ceremony thereafter, followed by sadya",
   groomParents: "Mr. Krishnan Unni<br>&amp; Mrs. Suma Krishnan",
   groomAddress: "Sreeragam House<br>Thrissur, Kerala",
   brideParents: "Mr. Gopalakrishnan Nair<br>&amp; Mrs. Geetha Nair",
-  brideAddress: "Lakshmi Nivas<br>Palakkad, Kerala",
+  brideAddress: "Lakshmi Nivas<br>Thiruvananthapuram, Kerala",
   groomSiblings: "Lakshmi Krishnan",
   brideSiblings: "Aravind Nair",
   blessingsOf: "Our Beloved Family &amp; Well-wishers",
@@ -29,9 +29,9 @@ const WEDDING_CONFIG = {
   // ISO timestamp in IST (+05:30) for the live countdown & calendar events
   eventStartIso: "2027-01-24T10:15:00+05:30",
   eventEndIso: "2027-01-24T13:30:00+05:30",
-  venueName: "Kumarakom Lake Resort",
-  venueAddress: "Vayitharamattom, Kumarakom, Kottayam, Kerala 686563",
-  mapsQuery: "Kumarakom Lake Resort, Kumarakom, Kottayam, Kerala 686563",
+  venueName: "Sree Padmanabhaswamy Temple Mandapam",
+  venueAddress: "East Fort, Pazhavangadi, Thiruvananthapuram, Kerala 695023",
+  mapsQuery: "Sree Padmanabhaswamy Temple, East Fort, Thiruvananthapuram, Kerala 695023",
   footerBrand: "SHUBH VIVAH • © 2027",
   defaultWishes: [
     {
@@ -98,7 +98,6 @@ const heroSection = document.getElementById("hero");
 const doorsStage = document.getElementById("doors-stage");
 const tapOpenBtn = document.getElementById("tap-open-btn");
 const scrollEnterBtn = document.getElementById("scroll-enter-btn");
-const skipBtn = document.getElementById("skip-btn");
 const floatingControls = document.getElementById("floating-controls");
 const replayBtn = document.getElementById("replay-btn");
 const navReplayBtn = document.getElementById("nav-replay-btn");
@@ -127,16 +126,6 @@ function handleTapToOpen() {
   doorGoneTimer = setTimeout(() => {
     doorsStage.classList.add("is-gone");
   }, 1750);
-}
-
-function skipToSecondPage() {
-  clearTimeout(doorFadeTimer);
-  clearTimeout(doorGoneTimer);
-  isDoorsOpen = true;
-  coverSection.classList.add("doors-open");
-  doorsStage.classList.add("is-fading", "is-gone");
-  document.body.style.overflow = "";
-  startMusic();
 }
 
 function replayInvitation() {
@@ -184,7 +173,6 @@ tapOpenBtn.addEventListener("click", (e) => {
 scrollEnterBtn.addEventListener("click", () => {
   heroSection.scrollIntoView({ behavior: "smooth" });
 });
-skipBtn.addEventListener("click", skipToSecondPage);
 replayBtn.addEventListener("click", replayInvitation);
 navReplayBtn.addEventListener("click", replayInvitation);
 
